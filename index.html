@@ -1,0 +1,1065 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ana Victoria Massoterapia | Massagem | Itapema, SC</title>
+  <meta name="description" content="Massoterapeuta especializada em alívio de dores e bem-estar integral em Itapema, SC. Massagem Relaxante, Drenagem Linfática, Modeladora, Magnética e Hipnose Terapêutica.">
+  <link rel="canonical" href="https://www.anavictoriamassoterapeuta.com.br/">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "HealthAndBeautyBusiness",
+    "name": "Ana Victoria Massoterapia",
+    "url": "https://www.anavictoriamassoterapeuta.com.br",
+    "telephone": "+5547991336459",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Rua 406 E, 133 - Morretes",
+      "addressLocality": "Itapema",
+      "addressRegion": "SC",
+      "postalCode": "88220-000",
+      "addressCountry": "BR"
+    },
+    "sameAs": ["https://www.instagram.com/victoria_massouterapeutaa/"]
+  }
+  </script>
+
+  <!-- GTM: substituir GTM-XXXXXXX pelo ID real -->
+  <!-- <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-XXXXXXX');</script> -->
+
+  <style>
+    :root {
+      --creme:       #FAF6F0;
+      --creme-alt:   #F0E8DE;
+      --header-bg:   #F5EDE5;
+      --marrom:      #5C3020;
+      --marrom-esc:  #3D2010;
+      --cinza-txt:   #4A3828;
+      --lavanda:     #C9ADCC;
+      --lavanda-esc: #A888B0;
+      --lavanda-bg:  #EDE0F0;
+      --preto:       #0D0D0D;
+      --branco:      #FFFFFF;
+      --borda:       rgba(92,48,32,0.15);
+      --verde-wa:    #25D366;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: Georgia, 'Times New Roman', serif;
+      background: var(--creme);
+      color: var(--cinza-txt);
+      line-height: 1.7;
+    }
+
+    a { text-decoration: none; color: inherit; }
+    img { max-width: 100%; height: auto; display: block; }
+    h1, h2, h3 { font-family: Georgia, serif; color: var(--marrom-esc); font-weight: 400; }
+    .container { max-width: 1100px; margin: 0 auto; padding: 0 28px; }
+
+    /* -------- TRIÂNGULO SVG (símbolo de proteção) -------- */
+    .triangulo {
+      display: inline-block;
+      width: 28px;
+      height: 24px;
+      vertical-align: middle;
+    }
+    .triangulo-lg {
+      width: 56px;
+      height: 48px;
+    }
+    .triangulo-hero {
+      width: 48px;
+      height: 42px;
+      filter: brightness(0) invert(1);
+      opacity: 0.85;
+    }
+
+    /* -------- HEADER -------- */
+    header {
+      position: fixed;
+      top: 0; left: 0; right: 0;
+      z-index: 1000;
+      background: var(--header-bg);
+      border-bottom: 1px solid var(--borda);
+      height: 72px;
+    }
+
+    .nav-inner {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 36px;
+      height: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+    }
+
+    .nav-logo {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .nav-logo img {
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      object-fit: cover;
+    }
+
+    .logo-text {
+      font-family: Georgia, serif;
+      font-size: 1.05rem;
+      color: var(--marrom);
+      font-style: italic;
+      letter-spacing: 0.02em;
+      line-height: 1.2;
+    }
+
+    .logo-sub {
+      font-family: Arial, sans-serif;
+      font-size: 0.6rem;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--lavanda-esc);
+      display: block;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 32px;
+      list-style: none;
+    }
+
+    .nav-links a {
+      font-family: Arial, sans-serif;
+      font-size: 0.85rem;
+      color: var(--marrom);
+      letter-spacing: 0.04em;
+      transition: opacity .2s;
+    }
+    .nav-links a:hover { opacity: .55; }
+
+    .btn-contato {
+      font-family: Arial, sans-serif;
+      font-size: 0.8rem;
+      color: var(--marrom);
+      border: 1.5px solid var(--marrom);
+      padding: 8px 24px;
+      border-radius: 30px;
+      letter-spacing: 0.05em;
+      transition: background .2s, color .2s;
+      white-space: nowrap;
+    }
+    .btn-contato:hover { background: var(--marrom); color: var(--branco); }
+
+    .nav-toggle {
+      display: none;
+      background: none;
+      border: none;
+      cursor: pointer;
+      flex-direction: column;
+      gap: 5px;
+      padding: 6px;
+    }
+    .nav-toggle span { display: block; width: 24px; height: 2px; background: var(--marrom); }
+
+    /* -------- MOBILE NAV -------- */
+    #mob {
+      display: none;
+      position: fixed;
+      inset: 0;
+      z-index: 1500;
+      background: var(--creme);
+      padding: 90px 36px 40px;
+      flex-direction: column;
+      gap: 28px;
+    }
+    #mob.open { display: flex; }
+    #mob a { font-family: Georgia, serif; font-size: 1.5rem; color: var(--marrom-esc); }
+    .mobile-close {
+      position: absolute;
+      top: 22px; right: 28px;
+      background: none; border: none;
+      font-size: 1.6rem; cursor: pointer;
+      color: var(--marrom);
+    }
+
+    /* -------- HERO -------- */
+    .hero {
+      margin-top: 72px;
+      position: relative;
+      min-height: 92vh;
+      display: flex;
+      align-items: center;
+      overflow: hidden;
+      background: #3D2010;
+    }
+
+    .hero-img {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center top;
+      opacity: 0.5;
+    }
+
+    .hero-overlay {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(to right, rgba(25,8,2,0.75) 35%, rgba(25,8,2,0.25) 100%);
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 2;
+      padding: 64px 52px;
+      max-width: 620px;
+    }
+
+    /* Triângulo de proteção no hero */
+    .hero-triangulo {
+      display: block;
+      margin-bottom: 28px;
+    }
+    .hero-triangulo img {
+      width: 52px;
+      filter: brightness(0) invert(1);
+      opacity: 0.9;
+    }
+
+    .hero-content h1 {
+      font-size: clamp(2.2rem, 5vw, 3.4rem);
+      color: var(--branco);
+      line-height: 1.2;
+      margin-bottom: 20px;
+      font-weight: 400;
+    }
+
+    .hero-content p {
+      font-family: Arial, sans-serif;
+      color: rgba(255,255,255,.85);
+      font-size: 1rem;
+      margin-bottom: 36px;
+      max-width: 460px;
+    }
+
+    .btn-hero {
+      display: inline-block;
+      background: var(--lavanda);
+      color: var(--marrom-esc);
+      padding: 14px 38px;
+      border-radius: 50px;
+      font-family: Arial, sans-serif;
+      font-size: 0.88rem;
+      letter-spacing: 0.06em;
+      transition: background .2s, transform .15s;
+    }
+    .btn-hero:hover { background: var(--lavanda-esc); color: var(--branco); transform: translateY(-1px); }
+
+    /* -------- SECTIONS -------- */
+    section { padding: 88px 0; }
+
+    .section-label {
+      font-family: Arial, sans-serif;
+      font-size: 0.72rem;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--lavanda-esc);
+      margin-bottom: 10px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .section-label img { width: 14px; opacity: 0.6; }
+
+    .section-title {
+      font-size: clamp(1.6rem, 3.5vw, 2.4rem);
+      color: var(--marrom-esc);
+      margin-bottom: 20px;
+      font-weight: 400;
+    }
+
+    .section-body {
+      font-family: Arial, sans-serif;
+      font-size: 0.95rem;
+      color: var(--cinza-txt);
+      line-height: 1.8;
+    }
+
+    /* -------- SOBRE -------- */
+    #sobre { background: var(--creme); }
+
+    .sobre-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 64px;
+      align-items: center;
+    }
+
+    .sobre-img-wrap {
+      position: relative;
+      border-radius: 4px;
+      overflow: hidden;
+      aspect-ratio: 3/4;
+    }
+
+    .sobre-img-wrap img.sobre-foto {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: top;
+      display: block;
+    }
+
+    /* Triângulo decorativo sobre a foto */
+    .sobre-triangulo {
+      position: absolute;
+      bottom: -1px;
+      right: -1px;
+      width: 80px;
+      opacity: 0.9;
+    }
+
+    /* -------- POR QUE -------- */
+    #porque { background: var(--creme-alt); }
+
+    .porque-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 64px;
+      align-items: start;
+    }
+
+    .porque-cards { display: flex; flex-direction: column; gap: 32px; }
+
+    .porque-card h3 {
+      font-size: 1rem;
+      margin-bottom: 8px;
+      color: var(--marrom);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .porque-card h3 img { width: 16px; opacity: 0.5; }
+
+    .porque-card p {
+      font-family: Arial, sans-serif;
+      font-size: 0.88rem;
+      color: var(--cinza-txt);
+      line-height: 1.75;
+    }
+
+    .porque-img-wrap {
+      border-radius: 4px;
+      overflow: hidden;
+      aspect-ratio: 3/4;
+    }
+    .porque-img-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: top;
+    }
+
+    /* -------- SERVIÇOS -------- */
+    #servicos { background: var(--creme); }
+
+    .servicos-header {
+      text-align: center;
+      margin-bottom: 52px;
+    }
+
+    .servicos-header .section-label { justify-content: center; }
+
+    .servicos-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 24px;
+    }
+
+    .servico-card {
+      border: 1px solid var(--borda);
+      border-radius: 4px;
+      padding: 36px 30px;
+      background: var(--branco);
+      transition: box-shadow .2s;
+      position: relative;
+    }
+    .servico-card:hover { box-shadow: 0 4px 24px rgba(92,48,32,0.08); }
+
+    /* triângulo mini no canto do card */
+    .card-tri {
+      position: absolute;
+      top: 16px;
+      right: 16px;
+      width: 18px;
+      opacity: 0.25;
+    }
+
+    .servico-icon { font-size: 2rem; margin-bottom: 16px; }
+    .servico-card h3 { font-size: 1.08rem; margin-bottom: 12px; color: var(--marrom); }
+    .servico-card p { font-family: Arial, sans-serif; font-size: 0.87rem; color: var(--cinza-txt); line-height: 1.75; }
+
+    /* -------- TRIÂNGULO DESTAQUE -------- */
+    .triangulo-section {
+      background: var(--preto);
+      padding: 64px 0;
+      text-align: center;
+    }
+
+    .triangulo-section img {
+      width: 120px;
+      filter: brightness(0) invert(1);
+      opacity: 0.95;
+      margin: 0 auto 24px;
+    }
+
+    .triangulo-section h2 {
+      color: var(--lavanda);
+      font-size: 1.4rem;
+      margin-bottom: 12px;
+    }
+
+    .triangulo-section p {
+      font-family: Arial, sans-serif;
+      color: rgba(255,255,255,.65);
+      font-size: 0.9rem;
+      max-width: 500px;
+      margin: 0 auto;
+      line-height: 1.75;
+    }
+
+    /* -------- DEPOIMENTOS -------- */
+    #depoimentos { background: var(--lavanda-bg); }
+
+    .depoimentos-header { text-align: center; margin-bottom: 48px; }
+    .depoimentos-header .section-label { justify-content: center; }
+
+    .depoimentos-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+    }
+
+    .dep-card {
+      background: var(--branco);
+      border-radius: 4px;
+      padding: 32px 26px;
+      border: 1px solid var(--borda);
+      position: relative;
+    }
+
+    .dep-tri {
+      position: absolute;
+      top: 16px;
+      right: 16px;
+      width: 16px;
+      opacity: 0.2;
+    }
+
+    .dep-texto {
+      font-family: Arial, sans-serif;
+      font-size: 0.88rem;
+      color: var(--cinza-txt);
+      line-height: 1.78;
+      font-style: italic;
+      margin-bottom: 18px;
+    }
+
+    .dep-autor {
+      font-family: Arial, sans-serif;
+      font-size: 0.83rem;
+      font-weight: 700;
+      color: var(--marrom);
+    }
+
+    .dep-aviso {
+      text-align: center;
+      margin-top: 32px;
+      font-family: Arial, sans-serif;
+      font-size: 0.78rem;
+      color: var(--lavanda-esc);
+      font-style: italic;
+    }
+
+    /* -------- HIPNOSE -------- */
+    #hipnose { background: var(--marrom-esc); padding: 88px 0; }
+
+    .hipnose-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 64px;
+      align-items: center;
+    }
+
+    .hipnose-img-wrap {
+      border-radius: 4px;
+      overflow: hidden;
+      aspect-ratio: 4/5;
+      position: relative;
+    }
+    .hipnose-img-wrap img.hipnose-foto {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: top;
+    }
+
+    .hipnose-tri-overlay {
+      position: absolute;
+      bottom: 20px;
+      left: 20px;
+      width: 60px;
+      filter: brightness(0) invert(1);
+      opacity: 0.7;
+    }
+
+    .hipnose-content .section-label { color: var(--lavanda); }
+    .hipnose-content .section-label img { filter: brightness(0) invert(1); opacity: .6; }
+    .hipnose-content .section-title { color: var(--lavanda); }
+    .hipnose-subtitle {
+      font-size: 1.05rem;
+      color: rgba(255,255,255,.7);
+      margin-bottom: 20px;
+      font-weight: 400;
+      font-style: italic;
+    }
+    .hipnose-content .section-body { color: rgba(255,255,255,.82); }
+
+    .hipnose-bullets { list-style: none; margin: 20px 0; display: flex; flex-direction: column; gap: 10px; }
+    .hipnose-bullets li {
+      font-family: Arial, sans-serif;
+      font-size: 0.9rem;
+      color: rgba(255,255,255,.8);
+      padding-left: 18px;
+      position: relative;
+    }
+    .hipnose-bullets li::before { content: '▾'; position: absolute; left: 0; color: var(--lavanda); font-size: 0.75rem; top: 3px; }
+
+    .hipnose-fecho {
+      font-family: Arial, sans-serif;
+      font-size: 0.88rem;
+      color: rgba(255,255,255,.55);
+      font-style: italic;
+      margin-top: 20px;
+      line-height: 1.7;
+    }
+
+    /* -------- CONTATO -------- */
+    #contato { background: var(--creme); }
+
+    .contato-grid {
+      display: grid;
+      grid-template-columns: 1.3fr 1fr;
+      gap: 64px;
+      align-items: start;
+    }
+
+    .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+    .form-group { display: flex; flex-direction: column; gap: 6px; margin-bottom: 16px; }
+    .form-group label { font-family: Arial, sans-serif; font-size: 0.8rem; color: var(--marrom); letter-spacing: 0.04em; }
+    .form-group input,
+    .form-group textarea {
+      border: 1px solid var(--borda);
+      border-radius: 3px;
+      padding: 11px 14px;
+      font-family: Arial, sans-serif;
+      font-size: 0.9rem;
+      color: var(--cinza-txt);
+      background: var(--branco);
+      outline: none;
+      transition: border-color .2s;
+    }
+    .form-group input:focus,
+    .form-group textarea:focus { border-color: var(--lavanda-esc); }
+    .form-group textarea { resize: vertical; min-height: 120px; }
+
+    .btn-enviar {
+      width: 100%;
+      background: var(--lavanda);
+      color: var(--marrom-esc);
+      border: none;
+      padding: 13px 36px;
+      border-radius: 50px;
+      font-family: Arial, sans-serif;
+      font-size: 0.88rem;
+      letter-spacing: 0.06em;
+      cursor: pointer;
+      transition: background .2s;
+      margin-top: 4px;
+    }
+    .btn-enviar:hover { background: var(--lavanda-esc); color: var(--branco); }
+
+    .contato-info h2 { font-size: 1.3rem; margin-bottom: 14px; }
+    .contato-info > p { font-family: Arial, sans-serif; font-size: 0.9rem; color: var(--cinza-txt); margin-bottom: 24px; line-height: 1.7; }
+
+    .c-detail {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      font-family: Arial, sans-serif;
+      font-size: 0.92rem;
+      color: var(--marrom);
+      margin-bottom: 14px;
+      line-height: 1.5;
+    }
+    .c-detail svg { width: 18px; height: 18px; fill: var(--lavanda-esc); flex-shrink: 0; margin-top: 2px; }
+
+    .social-links { display: flex; gap: 12px; margin-top: 22px; align-items: center; }
+
+    .social-link {
+      width: 40px; height: 40px;
+      border-radius: 50%;
+      background: var(--lavanda-bg);
+      display: flex; align-items: center; justify-content: center;
+      transition: background .2s;
+    }
+    .social-link:hover { background: var(--lavanda); }
+    .social-link svg { width: 18px; height: 18px; fill: var(--marrom); }
+
+    /* -------- FOOTER -------- */
+    footer { background: var(--marrom-esc); padding: 56px 0 32px; }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1.4fr 1fr 1fr;
+      gap: 48px;
+      margin-bottom: 44px;
+      align-items: start;
+    }
+
+    .footer-brand {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .footer-logo-wrap {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .footer-logo-wrap img.footer-logo-img {
+      width: 48px;
+      height: 48px;
+      border-radius: 50%;
+      object-fit: cover;
+    }
+
+    .footer-logo-text {
+      font-family: Georgia, serif;
+      font-style: italic;
+      font-size: 1.05rem;
+      color: var(--lavanda);
+    }
+
+    /* Triângulo no footer */
+    .footer-tri {
+      width: 28px;
+      filter: brightness(0) invert(1);
+      opacity: 0.4;
+      margin-top: 4px;
+    }
+
+    .footer-sub { font-family: Arial, sans-serif; font-size: 0.82rem; color: rgba(255,255,255,.48); line-height: 1.65; }
+
+    .footer-col h4 {
+      font-family: Arial, sans-serif;
+      font-size: 0.7rem;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--lavanda);
+      margin-bottom: 16px;
+    }
+    .footer-col ul { list-style: none; display: flex; flex-direction: column; gap: 10px; }
+    .footer-col ul li a { font-family: Arial, sans-serif; font-size: 0.85rem; color: rgba(255,255,255,.55); transition: color .2s; }
+    .footer-col ul li a:hover { color: var(--lavanda); }
+
+    .footer-bottom {
+      border-top: 1px solid rgba(255,255,255,.1);
+      padding-top: 24px;
+      font-family: Arial, sans-serif;
+      font-size: 0.78rem;
+      color: rgba(255,255,255,.32);
+      text-align: center;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+    }
+    .footer-bottom a { color: var(--lavanda); }
+    .footer-bottom img { width: 16px; filter: brightness(0) invert(1); opacity: .3; }
+
+    /* -------- WA FLOAT -------- */
+    .wa-float {
+      position: fixed;
+      bottom: 28px; right: 28px;
+      z-index: 2000;
+      width: 58px; height: 58px;
+      background: var(--verde-wa);
+      border-radius: 50%;
+      display: flex; align-items: center; justify-content: center;
+      box-shadow: 0 4px 16px rgba(0,0,0,.26);
+      transition: transform .2s;
+    }
+    .wa-float:hover { transform: scale(1.08); }
+    .wa-float svg { width: 30px; height: 30px; fill: white; }
+
+    /* -------- RESPONSIVE -------- */
+    @media (max-width: 900px) {
+      .nav-links, .btn-contato { display: none; }
+      .nav-toggle { display: flex; }
+      .sobre-grid, .porque-grid, .hipnose-grid, .contato-grid { grid-template-columns: 1fr; gap: 36px; }
+      .servicos-grid, .depoimentos-grid { grid-template-columns: 1fr; }
+      .footer-grid { grid-template-columns: 1fr; gap: 32px; }
+      .form-row { grid-template-columns: 1fr; }
+      .hero-content { padding: 40px 24px; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- HEADER -->
+<header>
+  <nav class="nav-inner">
+    <a href="#" class="nav-logo">
+      <img src="logo.png" alt="Ana Victoria Massoterapia logo">
+      <span class="logo-text">
+        Ana Victoria
+        <span class="logo-sub">Massoterapia</span>
+      </span>
+    </a>
+
+    <ul class="nav-links">
+      <li><a href="#sobre">Sobre</a></li>
+      <li><a href="#servicos">Serviços</a></li>
+      <li><a href="#hipnose">Hipnose terapêutica</a></li>
+      <li><a href="#depoimentos">Depoimentos</a></li>
+    </ul>
+
+    <a href="https://wa.me/5547991336459?text=Olá!%20Gostaria%20de%20agendar%20uma%20sessão." class="btn-contato" target="_blank" rel="noopener">Contato</a>
+
+    <button class="nav-toggle" aria-label="Menu" onclick="document.getElementById('mob').classList.toggle('open')">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+</header>
+
+<!-- MOBILE NAV -->
+<div id="mob">
+  <button class="mobile-close" onclick="document.getElementById('mob').classList.remove('open')">✕</button>
+  <a href="#sobre"       onclick="document.getElementById('mob').classList.remove('open')">Sobre</a>
+  <a href="#servicos"    onclick="document.getElementById('mob').classList.remove('open')">Serviços</a>
+  <a href="#hipnose"     onclick="document.getElementById('mob').classList.remove('open')">Hipnose terapêutica</a>
+  <a href="#depoimentos" onclick="document.getElementById('mob').classList.remove('open')">Depoimentos</a>
+  <a href="#contato"     onclick="document.getElementById('mob').classList.remove('open')">Contato</a>
+</div>
+
+<!-- HERO -->
+<section class="hero">
+  <img class="hero-img" src="foto-ana-1.jpg" alt="Ana Victoria Massoterapeuta">
+  <div class="hero-overlay"></div>
+  <div class="hero-content">
+    <span class="hero-triangulo">
+      <img src="triangulo.jpeg" alt="símbolo de proteção">
+    </span>
+    <h1>Massoterapia &amp;<br>Bem-estar Integral</h1>
+    <p>Experimente o alívio profundo de dores e o bem-estar integral através de técnicas terapêuticas especializadas!</p>
+    <a href="https://wa.me/5547991336459?text=Olá!%20Quero%20agendar%20uma%20sessão." class="btn-hero" target="_blank" rel="noopener">Agende Agora</a>
+  </div>
+</section>
+
+<!-- SOBRE MIM -->
+<section id="sobre">
+  <div class="container">
+    <div class="sobre-grid">
+      <div class="sobre-img-wrap">
+        <img class="sobre-foto" src="foto-ana-1.jpg" alt="Ana Victoria Massoterapeuta">
+        <img class="sobre-triangulo" src="triangulo.jpeg" alt="">
+      </div>
+      <div>
+        <p class="section-label">
+          <img src="triangulo.jpeg" alt="">
+          Quem sou eu
+        </p>
+        <h2 class="section-title">Sobre Mim</h2>
+        <p class="section-body">Sou massoterapeuta especializada em alívio de dores e bem-estar integral. Com anos de experiência, desenvolvi técnicas personalizadas que combinam conhecimento técnico com cuidado genuíno pelo bem-estar de cada cliente.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- POR QUE PROCURAR -->
+<section id="porque">
+  <div class="container">
+    <div class="porque-grid">
+      <div class="porque-cards">
+        <div class="porque-card">
+          <h3>
+            <img src="triangulo.jpeg" alt="">
+            Por que Procurar uma Massoterapeuta?
+          </h3>
+          <p>A massoterapia é uma prática comprovada que reduz o estresse, alivia dores crônicas, melhora a circulação e promove o equilíbrio entre corpo e mente.</p>
+        </div>
+        <div class="porque-card">
+          <h3>
+            <img src="triangulo.jpeg" alt="">
+            Benefícios para a Saúde
+          </h3>
+          <p>Os benefícios incluem alívio de tensões musculares, redução de dores nas costas e pescoço, melhora da qualidade do sono, fortalecimento do sistema imunológico e aumento do bem-estar geral.</p>
+        </div>
+        <div class="porque-card">
+          <h3>
+            <img src="triangulo.jpeg" alt="">
+            Minha Trajetória
+          </h3>
+          <p>Formada em Massoterapia com especialização em técnicas de relaxamento e tratamento de dores crônicas, dedico-me continuamente ao aperfeiçoamento para oferecer o melhor cuidado.</p>
+        </div>
+      </div>
+      <div class="porque-img-wrap">
+        <img src="foto-ana-2.jpg" alt="Ana Victoria com equipamentos de massagem">
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVIÇOS -->
+<section id="servicos">
+  <div class="container">
+    <div class="servicos-header">
+      <p class="section-label">
+        <img src="triangulo.jpeg" alt="">
+        O que ofereço
+      </p>
+      <h2 class="section-title">Meus Serviços</h2>
+    </div>
+    <div class="servicos-grid">
+      <div class="servico-card">
+        <img class="card-tri" src="triangulo.jpeg" alt="">
+        <div class="servico-icon">🌊</div>
+        <h3>Massagem Relaxante</h3>
+        <p>Sessão de massagem profunda focada em relaxamento total, alívio de tensões musculares e promoção do bem-estar geral do corpo e da mente.</p>
+      </div>
+      <div class="servico-card">
+        <img class="card-tri" src="triangulo.jpeg" alt="">
+        <div class="servico-icon">💧</div>
+        <h3>Drenagem Linfática</h3>
+        <p>Técnica especializada que estimula o sistema linfático, reduzindo inchaços, melhorando a circulação e auxiliando na eliminação de toxinas do organismo.</p>
+      </div>
+      <div class="servico-card">
+        <img class="card-tri" src="triangulo.jpeg" alt="">
+        <div class="servico-icon">✨</div>
+        <h3>Massagem Modeladora</h3>
+        <p>Massagem focada em moldagem corporal, estimulando a circulação e ajudando a reduzir a aparência de celulite e gordura localizada.</p>
+      </div>
+      <div class="servico-card">
+        <img class="card-tri" src="triangulo.jpeg" alt="">
+        <div class="servico-icon">🔮</div>
+        <h3>Massagem Magnética</h3>
+        <p>Inovadora técnica que combina massagem com campos magnéticos para potencializar a circulação, aliviar dores e acelerar processos de recuperação.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TRIÂNGULO DESTAQUE — símbolo de proteção -->
+<div class="triangulo-section">
+  <img src="triangulo.jpeg" alt="Triângulo de proteção Ana Victoria">
+  <h2>Símbolo de Proteção</h2>
+  <p>O triângulo invertido é o símbolo de proteção e energia que guia meu trabalho — uma presença constante em cada sessão, criando um espaço sagrado de cura e transformação.</p>
+</div>
+
+<!-- DEPOIMENTOS -->
+<section id="depoimentos">
+  <div class="container">
+    <div class="depoimentos-header">
+      <p class="section-label">
+        <img src="triangulo.jpeg" alt="">
+        Clientes
+      </p>
+      <h2 class="section-title">Depoimentos de Clientes</h2>
+    </div>
+    <div class="depoimentos-grid">
+      <div class="dep-card">
+        <img class="dep-tri" src="triangulo.jpeg" alt="">
+        <p class="dep-texto">"Insira aqui o depoimento real de um cliente."</p>
+        <p class="dep-autor">— Nome do Cliente</p>
+      </div>
+      <div class="dep-card">
+        <img class="dep-tri" src="triangulo.jpeg" alt="">
+        <p class="dep-texto">"Insira aqui o depoimento real de um cliente."</p>
+        <p class="dep-autor">— Nome do Cliente</p>
+      </div>
+      <div class="dep-card">
+        <img class="dep-tri" src="triangulo.jpeg" alt="">
+        <p class="dep-texto">"Insira aqui o depoimento real de um cliente."</p>
+        <p class="dep-autor">— Nome do Cliente</p>
+      </div>
+    </div>
+    <p class="dep-aviso">⚠️ Substitua pelos depoimentos reais dos seus clientes antes de publicar.</p>
+  </div>
+</section>
+
+<!-- HIPNOSE TERAPÊUTICA -->
+<section id="hipnose">
+  <div class="container">
+    <div class="hipnose-grid">
+      <div class="hipnose-img-wrap">
+        <img class="hipnose-foto" src="foto-ana-3.jpg" alt="Ana Victoria — Hipnose Terapêutica">
+        <img class="hipnose-tri-overlay" src="triangulo.jpeg" alt="">
+      </div>
+      <div class="hipnose-content">
+        <p class="section-label">
+          <img src="triangulo.jpeg" alt="">
+          Tratamento especializado
+        </p>
+        <h2 class="section-title">Hipnose Terapêutica</h2>
+        <h3 class="hipnose-subtitle">Uma Viagem para o Seu Eu Interior</h3>
+        <p class="section-body">Imagine um estado onde toda tensão desaparece, onde sua mente fica clara e aberta, onde você tem acesso às suas capacidades mais profundas de cura e transformação.</p>
+        <p class="section-body" style="margin-top:14px;">Durante uma sessão, você é guiado em uma jornada interna onde:</p>
+        <ul class="hipnose-bullets">
+          <li>O tempo parece desacelerar</li>
+          <li>A mente se aquieta</li>
+          <li>As respostas que você procura emergem naturalmente</li>
+          <li>A cura começa de dentro para fora</li>
+          <li>Você reconecta com seu poder pessoal</li>
+        </ul>
+        <p class="hipnose-fecho">Não é escapismo — é um retorno a si mesmo. Um espaço sagrado onde transformação real acontece.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTATO -->
+<section id="contato">
+  <div class="container">
+    <div class="contato-grid">
+      <div>
+        <p class="section-label">
+          <img src="triangulo.jpeg" alt="">
+          Fale comigo
+        </p>
+        <h2 class="section-title" style="margin-bottom:28px;">Entre em Contato</h2>
+        <form onsubmit="enviarWA(event)">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="fn">Primeiro Nome</label>
+              <input type="text" id="fn" placeholder="Ana" required>
+            </div>
+            <div class="form-group">
+              <label for="ln">Sobrenome</label>
+              <input type="text" id="ln" placeholder="Silva">
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="em">Email</label>
+            <input type="email" id="em" placeholder="seu@email.com">
+          </div>
+          <div class="form-group">
+            <label for="tel">Telefone</label>
+            <input type="tel" id="tel" placeholder="(47) 99999-9999">
+          </div>
+          <div class="form-group">
+            <label for="msg">Mensagem</label>
+            <textarea id="msg" placeholder="Olá! Gostaria de agendar uma sessão..." required></textarea>
+          </div>
+          <button type="submit" class="btn-enviar">Enviar</button>
+        </form>
+      </div>
+
+      <div class="contato-info">
+        <h2>Tem dúvidas ou gostaria de agendar uma sessão?</h2>
+        <p>Entre em contato comigo! Estou aqui para ajudar você a alcançar o bem-estar que merece.</p>
+
+        <div class="c-detail">
+          <svg viewBox="0 0 24 24"><path d="M6.62 10.79a15.05 15.05 0 006.59 6.59l2.2-2.2a1 1 0 011.01-.24 11.47 11.47 0 003.59.57 1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.5a1 1 0 011 1 11.47 11.47 0 00.57 3.59 1 1 0 01-.24 1.01z"/></svg>
+          <span>(47) 99133-6459</span>
+        </div>
+
+        <div class="c-detail">
+          <svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5A2.5 2.5 0 1112 6.5a2.5 2.5 0 010 5z"/></svg>
+          <span>Rua 406 E, 133 - Morretes<br>Itapema - SC, 88220-000</span>
+        </div>
+
+        <div class="social-links">
+          <a href="https://www.instagram.com/victoria_massouterapeutaa/" class="social-link" target="_blank" rel="noopener" aria-label="Instagram">
+            <svg viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+          </a>
+          <a href="https://wa.me/5547991336459?text=Olá!%20Gostaria%20de%20agendar%20uma%20sessão." class="social-link" target="_blank" rel="noopener" aria-label="WhatsApp">
+            <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="footer-logo-wrap">
+          <img class="footer-logo-img" src="logo.png" alt="Logo Ana Victoria">
+          <span class="footer-logo-text">Ana Victória<br><span style="font-size:.75rem;font-style:normal;letter-spacing:.14em;color:rgba(255,255,255,.35);font-family:Arial,sans-serif;">MASSOTERAPIA</span></span>
+        </div>
+        <img class="footer-tri" src="triangulo.jpeg" alt="símbolo de proteção">
+        <p class="footer-sub">Rua 406 E, 133 - Morretes<br>Itapema - SC, 88220-000<br>Tel: (47) 99133-6459</p>
+      </div>
+      <div class="footer-col">
+        <h4>Menu</h4>
+        <ul>
+          <li><a href="#sobre">Sobre</a></li>
+          <li><a href="#servicos">Serviços</a></li>
+          <li><a href="#hipnose">Hipnose terapêutica</a></li>
+          <li><a href="#depoimentos">Depoimentos</a></li>
+          <li><a href="#contato">Contato</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Redes Sociais</h4>
+        <ul>
+          <li><a href="https://www.instagram.com/victoria_massouterapeutaa/" target="_blank" rel="noopener">Instagram</a></li>
+          <li><a href="https://wa.me/5547991336459" target="_blank" rel="noopener">WhatsApp</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <img src="triangulo.jpeg" alt="">
+      © 2026 Ana Victoria Massoterapia · Desenvolvido por <a href="https://adrenalize.com.br" target="_blank" rel="noopener">Adrenalize Digital</a>
+    </div>
+  </div>
+</footer>
+
+<!-- WHATSAPP FLUTUANTE -->
+<a href="https://wa.me/5547991336459?text=Olá!%20Quero%20agendar%20uma%20sessão." class="wa-float" target="_blank" rel="noopener" aria-label="Fale pelo WhatsApp">
+  <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+</a>
+
+<script>
+  function enviarWA(e) {
+    e.preventDefault();
+    const nome = document.getElementById('fn').value;
+    const sob  = document.getElementById('ln').value;
+    const tel  = document.getElementById('tel').value;
+    const msg  = document.getElementById('msg').value;
+    const txt  = encodeURIComponent(`Olá Ana Victoria! Me chamo ${nome} ${sob}. Telefone: ${tel}. Mensagem: ${msg}`);
+    window.open(`https://wa.me/5547991336459?text=${txt}`, '_blank');
+  }
+</script>
+
+</body>
+</html>
